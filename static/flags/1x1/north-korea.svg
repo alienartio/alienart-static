@@ -1,15 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-kp" viewBox="0 0 512 512">
-  <defs>
-    <clipPath id="kp-a">
-      <path fill-opacity=".7" d="M92.2 7.8h593.6v485.5H92.2z"/>
-    </clipPath>
-  </defs>
-  <g fill-rule="evenodd" clip-path="url(#kp-a)" transform="matrix(.86254 0 0 1.0546 -79.5 -8.3)">
-    <path fill="#fff" stroke="#000" stroke-width="1.1" d="M991.8 492.9H4.2V8.4h987.6z"/>
-    <path fill="#3e5698" d="M991.8 405.2H4.2V493h987.6z"/>
-    <path fill="#c60000" d="M991.8 384.9H4.2V116.4h987.6z"/>
-    <path fill="#3e5698" d="M991.8 8.4H4.2V96h987.6z"/>
-    <path fill="#fff" d="M473 250.7c0 60.1-61.5 108.9-137.4 108.9-76 0-137.6-48.8-137.6-109 0-60.1 61.6-108.9 137.6-108.9S473 190.5 473 250.7"/>
-    <path fill="#c40000" d="m402.9 326.8-66.1-38.6-67.1 39 26.3-62.8-66.1-38.5 82.4-.3 26.2-63 24.5 62.8 82.4-.4-67.2 39z"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512"><svg x="0" y="0" width="512" height="512" viewBox="0 0 1188 720" preserveAspectRatio="xMidYMid slice" version="1.1"
+  
+  
+   id="svg7"
+   xml:space="preserve"
+  
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs7" /><rect
+     style="fill:#034da2;fill-opacity:1;stroke-width:150"
+     id="rect1"
+     width="1188"
+     height="720"
+     x="0"
+     y="0" /><rect
+     style="fill:#ffffff;fill-opacity:1;stroke-width:122.474"
+     id="rect2"
+     width="1188"
+     height="480"
+     x="0"
+     y="120" /><rect
+     style="fill:#ec1d25;fill-opacity:1;stroke-width:113.468"
+     id="rect3"
+     width="1188"
+     height="412"
+     x="0"
+     y="154" /><circle
+     style="fill:#ffffff;fill-opacity:1;stroke-width:279.187"
+     id="circle7"
+     cx="475.2"
+     cy="360"
+     r="160" /><path
+     style="fill:#ec1d25;fill-opacity:1;stroke-width:150"
+     d="m 475.20002,205 -91.10673,280.39763 238.52048,-173.29526 -294.82752,-1e-5 238.52047,173.29527 z"
+     id="path8" /></svg></svg>

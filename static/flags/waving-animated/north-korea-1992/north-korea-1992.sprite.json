@@ -1,0 +1,9 @@
+{
+  "imageUrl": "./north-korea-1992.sprite.png",
+  "previewUrl": "./north-korea-1992.webp",
+  "width": 512,
+  "height": 512,
+  "frameRate": 30,
+  "frames": 30,
+  "variants": 1
+}

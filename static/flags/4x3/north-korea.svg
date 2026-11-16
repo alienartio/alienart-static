@@ -1,15 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-kp" viewBox="0 0 640 480">
-  <defs>
-    <clipPath id="kp-a">
-      <path fill-opacity=".7" d="M5 .1h682.6V512H5.1z"/>
-    </clipPath>
-  </defs>
-  <g fill-rule="evenodd" clip-path="url(#kp-a)" transform="translate(-4.8 -.1)scale(.93768)">
-    <path fill="#fff" stroke="#000" d="M776 511.5H-76V.5h852z"/>
-    <path fill="#3e5698" d="M776 419H-76v92.5h852z"/>
-    <path fill="#c60000" d="M776 397.6H-76V114.4h852z"/>
-    <path fill="#3e5698" d="M776 .6H-76V93h852z"/>
-    <path fill="#fff" d="M328.5 256c0 63.5-53 115-118.6 115S91.3 319.5 91.3 256s53-114.8 118.6-114.8c65.5 0 118.6 51.4 118.6 114.9z"/>
-    <path fill="#c40000" d="m175.8 270.6-57-40.7 71-.2 22.7-66.4 21.1 66.1 71-.4-57.9 41.2 21.3 66.1-57-40.7-58 41.3z"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="480" viewBox="0 0 640 480"><svg x="0" y="0" width="640" height="480" viewBox="0 0 1188 720" preserveAspectRatio="xMidYMid slice" version="1.1"
+  
+  
+   id="svg7"
+   xml:space="preserve"
+  
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs7" /><rect
+     style="fill:#034da2;fill-opacity:1;stroke-width:150"
+     id="rect1"
+     width="1188"
+     height="720"
+     x="0"
+     y="0" /><rect
+     style="fill:#ffffff;fill-opacity:1;stroke-width:122.474"
+     id="rect2"
+     width="1188"
+     height="480"
+     x="0"
+     y="120" /><rect
+     style="fill:#ec1d25;fill-opacity:1;stroke-width:113.468"
+     id="rect3"
+     width="1188"
+     height="412"
+     x="0"
+     y="154" /><circle
+     style="fill:#ffffff;fill-opacity:1;stroke-width:279.187"
+     id="circle7"
+     cx="475.2"
+     cy="360"
+     r="160" /><path
+     style="fill:#ec1d25;fill-opacity:1;stroke-width:150"
+     d="m 475.20002,205 -91.10673,280.39763 238.52048,-173.29526 -294.82752,-1e-5 238.52047,173.29527 z"
+     id="path8" /></svg></svg>
