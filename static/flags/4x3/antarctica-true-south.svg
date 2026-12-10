@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" fill="none"><g clip-path="url(#clip0_370_2)"><mask id="mask0_370_2" width="900" height="600" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#D9D9D9" d="M0 0h900v600H0z"/></mask><g mask="url(#mask0_370_2)"><path fill="#fff" d="M-50 0H950v600H-50"/><path fill="#1B2F4C" d="M-50 0v300h333.333L450 33.333 616.667 300 450 366.667 283.333 300 450 566.667 616.667 300H950V0"/></g></g><defs><clipPath id="clip0_370_2"><path fill="#fff" d="M0 0h900v600H0z"/></clipPath></defs></svg>
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_223_1037)">
+<mask id="mask0_223_1037" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="480">
+<path d="M640 0H0V480H640V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_223_1037)">
+<mask id="mask1_223_1037" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="480">
+<path d="M640 0H0V480H640V0Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask1_223_1037)">
+<path d="M-35.5557 0H675.555V480H-35.5557" fill="white"/>
+<path d="M-35.5557 0V240H201.481L320 26.6666L438.519 240L320 293.334L201.481 240L320 453.334L438.519 240H675.555V0" fill="#1B2F4C"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_223_1037">
+<rect width="640" height="480" fill="white"/>
+</clipPath>
+</defs>
+</svg>
