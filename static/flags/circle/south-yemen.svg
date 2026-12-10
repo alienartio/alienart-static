@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512"><defs><clipPath id="alienart-flag-frame"><circle cx="256" cy="256" r="256"/></clipPath></defs><g clip-path="url(#alienart-flag-frame)"><svg x="0" y="0" width="512" height="512" viewBox="0 0 1800 1200" preserveAspectRatio="xMinYMid slice" version="1.0"><rect width="1800" height="1200" fill="#ce1126"/>
+  <rect y="400" width="1800" height="800" fill="#fff"/>
+  <rect y="800" width="1800" height="400" fill="#000"/>
+  <g transform="scale(1.1055409,1.1111111)">
+    <polygon points="0,1200 600,600 0,0" style="fill:#80c3e6" transform="scale(1.0666667,0.9)"/>
+    <path d="M 314.0137,417.6 V 662.4 L 170.107,464.37959 403.0139,540.09911 170.107,615.81863 Z" fill="#ce1126"/>
+  </g></svg></g></svg>
