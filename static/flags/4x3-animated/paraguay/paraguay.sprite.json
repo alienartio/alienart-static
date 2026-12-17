@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./paraguay.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/paraguay/91c2105e270d/paraguay.sprite.png",
   "previewUrl": "./paraguay.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/paraguay/5dde7286e575/paraguay.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./madagascar.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/madagascar/46f434b09a4a/madagascar.sprite.png",
   "previewUrl": "./madagascar.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/madagascar/09db7a05e2f4/madagascar.sprite.128.webp"
+    }
+  ]
 }

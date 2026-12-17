@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./mozambique.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/mozambique/f8771b00ca19/mozambique.sprite.png",
   "previewUrl": "./mozambique.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/mozambique/d029dc2f75a9/mozambique.sprite.128.webp"
+    }
+  ]
 }

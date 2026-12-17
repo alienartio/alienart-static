@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./saint-pierre-and-miquelon.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/saint-pierre-and-miquelon/33c90340c14b/saint-pierre-and-miquelon.sprite.png",
   "previewUrl": "./saint-pierre-and-miquelon.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/saint-pierre-and-miquelon/9acbeb259fce/saint-pierre-and-miquelon.sprite.128.webp"
+    }
+  ]
 }

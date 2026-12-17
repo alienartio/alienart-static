@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./jersey.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/jersey/7191dc1386f7/jersey.sprite.png",
   "previewUrl": "./jersey.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/jersey/6aa24ac6ec71/jersey.sprite.128.webp"
+    }
+  ]
 }

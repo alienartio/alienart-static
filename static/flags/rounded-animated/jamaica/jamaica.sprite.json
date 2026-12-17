@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./jamaica.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/jamaica/c7c8a548c766/jamaica.sprite.png",
   "previewUrl": "./jamaica.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/jamaica/2c0e1e4fb9cb/jamaica.sprite.128.webp"
+    }
+  ]
 }

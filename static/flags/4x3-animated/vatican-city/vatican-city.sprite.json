@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./vatican-city.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/vatican-city/1853523806d8/vatican-city.sprite.png",
   "previewUrl": "./vatican-city.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/vatican-city/28db93214d86/vatican-city.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./saint-helena.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/saint-helena/6c3084bced55/saint-helena.sprite.png",
   "previewUrl": "./saint-helena.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/saint-helena/afda5b5b97cc/saint-helena.sprite.128.webp"
+    }
+  ]
 }

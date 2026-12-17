@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./south-africa-1928.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/south-africa-1928/0b0fb679a058/south-africa-1928.sprite.png",
   "previewUrl": "./south-africa-1928.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/south-africa-1928/8c4f033bcd34/south-africa-1928.sprite.128.webp"
+    }
+  ]
 }

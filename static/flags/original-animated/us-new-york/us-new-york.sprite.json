@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-new-york.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-new-york/fde5ba6fb422/us-new-york.sprite.png",
   "previewUrl": "./us-new-york.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-new-york/6e918a6aa39d/us-new-york.sprite.128.webp"
+    }
+  ]
 }

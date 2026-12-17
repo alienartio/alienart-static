@@ -1,1 +1,7 @@
 .DS_Store
+
+# Smaller flag sprite sheets (<slug>.sprite.128.webp) are built by
+# alienart-charts' addFlagSpriteSizes and served from Spaces
+# (uploadFlagSprites); the sprite JSON points at the uploaded copies.
+static/flags/*-animated/*/*.sprite.[0-9]*.webp
+static/flags/*-animated/*/*.sprite.[0-9]*.png

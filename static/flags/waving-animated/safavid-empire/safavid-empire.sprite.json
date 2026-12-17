@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./safavid-empire.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/safavid-empire/91dbe5c3bd3d/safavid-empire.sprite.png",
   "previewUrl": "./safavid-empire.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/safavid-empire/5dc7dc7b0d59/safavid-empire.sprite.128.webp"
+    }
+  ]
 }

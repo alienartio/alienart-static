@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./cameroon.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/cameroon/9047c1b5e263/cameroon.sprite.png",
   "previewUrl": "./cameroon.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/cameroon/6d312dffd3bd/cameroon.sprite.128.webp"
+    }
+  ]
 }

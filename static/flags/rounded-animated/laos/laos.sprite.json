@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./laos.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/laos/921dd35efb25/laos.sprite.png",
   "previewUrl": "./laos.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/laos/9a96182d0f88/laos.sprite.128.webp"
+    }
+  ]
 }

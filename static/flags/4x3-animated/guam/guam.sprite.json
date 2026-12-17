@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./guam.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/guam/01f1f86f9dfc/guam.sprite.png",
   "previewUrl": "./guam.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/guam/bdc45447622d/guam.sprite.128.webp"
+    }
+  ]
 }

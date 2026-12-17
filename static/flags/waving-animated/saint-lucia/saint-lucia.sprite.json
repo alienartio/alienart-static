@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./saint-lucia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/saint-lucia/7284c86698fe/saint-lucia.sprite.png",
   "previewUrl": "./saint-lucia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/saint-lucia/48147659ddad/saint-lucia.sprite.128.webp"
+    }
+  ]
 }

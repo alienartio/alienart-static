@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./portugal-30.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/portugal-30/f58cebd4fd28/portugal-30.sprite.png",
   "previewUrl": "./portugal-30.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/portugal-30/f1d8885d1e46/portugal-30.sprite.128.webp"
+    }
+  ]
 }

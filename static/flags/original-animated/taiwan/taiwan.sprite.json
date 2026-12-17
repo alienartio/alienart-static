@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./taiwan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/taiwan/df7d504ef0ad/taiwan.sprite.png",
   "previewUrl": "./taiwan.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/taiwan/38e5f79f3809/taiwan.sprite.128.webp"
+    }
+  ]
 }

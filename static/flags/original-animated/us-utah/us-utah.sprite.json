@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-utah.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-utah/c80d2f3db22d/us-utah.sprite.png",
   "previewUrl": "./us-utah.webp",
   "width": 853,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 213,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-utah/827eac4063c3/us-utah.sprite.128.webp"
+    }
+  ]
 }

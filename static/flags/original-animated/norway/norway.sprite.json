@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./norway.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/norway/ad4afba7a80d/norway.sprite.png",
   "previewUrl": "./norway.webp",
   "width": 704,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 176,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/norway/014dffc0c52b/norway.sprite.128.webp"
+    }
+  ]
 }

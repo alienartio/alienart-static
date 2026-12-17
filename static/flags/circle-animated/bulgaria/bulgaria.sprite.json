@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./bulgaria.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/bulgaria/1b1e6542bf62/bulgaria.sprite.png",
   "previewUrl": "./bulgaria.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/bulgaria/0e4d28e107e5/bulgaria.sprite.128.webp"
+    }
+  ]
 }

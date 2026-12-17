@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./micronesia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/micronesia/df56e576a21e/micronesia.sprite.png",
   "previewUrl": "./micronesia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/micronesia/0db2f1917a65/micronesia.sprite.128.webp"
+    }
+  ]
 }

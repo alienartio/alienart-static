@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./zimbabwe.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/zimbabwe/333623e34a41/zimbabwe.sprite.png",
   "previewUrl": "./zimbabwe.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/zimbabwe/2b020bfa6ec0/zimbabwe.sprite.128.webp"
+    }
+  ]
 }

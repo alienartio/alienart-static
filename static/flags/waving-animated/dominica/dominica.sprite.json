@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./dominica.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/dominica/4143c7a93d2a/dominica.sprite.png",
   "previewUrl": "./dominica.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/dominica/61028fdb11ad/dominica.sprite.128.webp"
+    }
+  ]
 }

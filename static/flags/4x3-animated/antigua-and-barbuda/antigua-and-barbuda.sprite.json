@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./antigua-and-barbuda.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/antigua-and-barbuda/726fd54e0291/antigua-and-barbuda.sprite.png",
   "previewUrl": "./antigua-and-barbuda.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/antigua-and-barbuda/67e17789d4db/antigua-and-barbuda.sprite.128.webp"
+    }
+  ]
 }

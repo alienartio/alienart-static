@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./rwanda.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/rwanda/23192bf83e86/rwanda.sprite.png",
   "previewUrl": "./rwanda.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/rwanda/8685b1537179/rwanda.sprite.128.webp"
+    }
+  ]
 }

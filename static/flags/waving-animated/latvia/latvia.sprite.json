@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./latvia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/latvia/953ff9db2a63/latvia.sprite.png",
   "previewUrl": "./latvia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/latvia/90701f059560/latvia.sprite.128.webp"
+    }
+  ]
 }

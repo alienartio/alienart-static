@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./belize.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/belize/d98c63f1930a/belize.sprite.png",
   "previewUrl": "./belize.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/belize/6999ebfeda34/belize.sprite.128.webp"
+    }
+  ]
 }

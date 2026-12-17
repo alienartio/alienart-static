@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-nebraska.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-nebraska/2756d45e5d9c/us-nebraska.sprite.png",
   "previewUrl": "./us-nebraska.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-nebraska/313fdbc1b81e/us-nebraska.sprite.128.webp"
+    }
+  ]
 }

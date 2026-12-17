@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./jordan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/jordan/dd8aa42c30f7/jordan.sprite.png",
   "previewUrl": "./jordan.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/jordan/263d8539b2c8/jordan.sprite.128.webp"
+    }
+  ]
 }

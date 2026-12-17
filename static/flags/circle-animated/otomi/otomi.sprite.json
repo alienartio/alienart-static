@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./otomi.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/otomi/d7ca22870323/otomi.sprite.png",
   "previewUrl": "./otomi.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/otomi/841613700d02/otomi.sprite.128.webp"
+    }
+  ]
 }

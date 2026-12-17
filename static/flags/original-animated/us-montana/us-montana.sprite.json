@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-montana.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-montana/f2a1c2f26eb4/us-montana.sprite.png",
   "previewUrl": "./us-montana.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-montana/769f45b7c174/us-montana.sprite.128.webp"
+    }
+  ]
 }

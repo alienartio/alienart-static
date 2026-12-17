@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./bhutan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/bhutan/98b1f697a287/bhutan.sprite.png",
   "previewUrl": "./bhutan.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/bhutan/f41d02a4709e/bhutan.sprite.128.webp"
+    }
+  ]
 }

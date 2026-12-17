@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./palestine.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/palestine/a28453a82db0/palestine.sprite.png",
   "previewUrl": "./palestine.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/palestine/8235f9e423f0/palestine.sprite.128.webp"
+    }
+  ]
 }

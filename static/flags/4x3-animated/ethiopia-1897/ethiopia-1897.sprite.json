@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./ethiopia-1897.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/ethiopia-1897/af1b5de089f3/ethiopia-1897.sprite.png",
   "previewUrl": "./ethiopia-1897.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/ethiopia-1897/12adbb35e9fd/ethiopia-1897.sprite.128.webp"
+    }
+  ]
 }

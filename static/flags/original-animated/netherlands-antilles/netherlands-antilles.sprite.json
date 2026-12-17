@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./netherlands-antilles.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/netherlands-antilles/4338d9be0236/netherlands-antilles.sprite.png",
   "previewUrl": "./netherlands-antilles.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/netherlands-antilles/19fd6cc9cbaf/netherlands-antilles.sprite.128.webp"
+    }
+  ]
 }

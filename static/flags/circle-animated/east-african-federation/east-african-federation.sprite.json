@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./east-african-federation.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/east-african-federation/4e8d7f96c0a7/east-african-federation.sprite.png",
   "previewUrl": "./east-african-federation.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/east-african-federation/5126a5a9876f/east-african-federation.sprite.128.webp"
+    }
+  ]
 }

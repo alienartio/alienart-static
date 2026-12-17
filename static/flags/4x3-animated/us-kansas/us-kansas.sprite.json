@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-kansas.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-kansas/dede9a5ba12a/us-kansas.sprite.png",
   "previewUrl": "./us-kansas.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-kansas/f77225e6b1ff/us-kansas.sprite.128.webp"
+    }
+  ]
 }

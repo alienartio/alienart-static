@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./quechua.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/quechua/ce4c78cf1de1/quechua.sprite.png",
   "previewUrl": "./quechua.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/quechua/ca3d1a6230d6/quechua.sprite.128.webp"
+    }
+  ]
 }

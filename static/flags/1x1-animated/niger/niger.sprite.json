@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./niger.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/niger/f88f304fce9b/niger.sprite.png",
   "previewUrl": "./niger.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/niger/51a728951f9d/niger.sprite.128.webp"
+    }
+  ]
 }

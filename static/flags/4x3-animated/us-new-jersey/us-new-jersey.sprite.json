@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-new-jersey.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-new-jersey/0a25def3e62c/us-new-jersey.sprite.png",
   "previewUrl": "./us-new-jersey.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-new-jersey/ddc050cc361d/us-new-jersey.sprite.128.webp"
+    }
+  ]
 }

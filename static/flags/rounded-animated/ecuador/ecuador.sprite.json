@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./ecuador.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/ecuador/5e85e027ad11/ecuador.sprite.png",
   "previewUrl": "./ecuador.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/ecuador/988ea29bfbda/ecuador.sprite.128.webp"
+    }
+  ]
 }

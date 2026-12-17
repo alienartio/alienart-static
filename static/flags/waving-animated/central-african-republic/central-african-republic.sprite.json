@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./central-african-republic.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/central-african-republic/73c6e8e2844c/central-african-republic.sprite.png",
   "previewUrl": "./central-african-republic.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/central-african-republic/675fe90032a6/central-african-republic.sprite.128.webp"
+    }
+  ]
 }

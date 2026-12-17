@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./cocos-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/cocos-islands/8f02ec3e5b89/cocos-islands.sprite.png",
   "previewUrl": "./cocos-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/cocos-islands/edbb8ac28b68/cocos-islands.sprite.128.webp"
+    }
+  ]
 }

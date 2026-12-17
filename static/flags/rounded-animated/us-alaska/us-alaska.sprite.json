@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-alaska.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-alaska/38c38356cbb6/us-alaska.sprite.png",
   "previewUrl": "./us-alaska.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-alaska/066f6b1ce46a/us-alaska.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./benin.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/benin/14e124bdde3a/benin.sprite.png",
   "previewUrl": "./benin.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/benin/308a477a1204/benin.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./georgia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/georgia/1fcbfa9b447d/georgia.sprite.png",
   "previewUrl": "./georgia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/georgia/0b2b9163c948/georgia.sprite.128.webp"
+    }
+  ]
 }

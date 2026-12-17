@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./dominican-republic.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/dominican-republic/6cca8ae92c16/dominican-republic.sprite.png",
   "previewUrl": "./dominican-republic.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/dominican-republic/fc6ae44c6909/dominican-republic.sprite.128.webp"
+    }
+  ]
 }

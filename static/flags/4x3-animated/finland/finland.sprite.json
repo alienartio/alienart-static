@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./finland.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/finland/75ef7ebbe49b/finland.sprite.png",
   "previewUrl": "./finland.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/finland/09d9be9518c0/finland.sprite.128.webp"
+    }
+  ]
 }

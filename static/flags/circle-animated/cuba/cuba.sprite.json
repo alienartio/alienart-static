@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./cuba.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/cuba/b9849c85e71d/cuba.sprite.png",
   "previewUrl": "./cuba.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/cuba/6bf61d5af7a8/cuba.sprite.128.webp"
+    }
+  ]
 }

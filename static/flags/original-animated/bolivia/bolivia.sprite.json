@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./bolivia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/bolivia/cf2ebd34eb97/bolivia.sprite.png",
   "previewUrl": "./bolivia.webp",
   "width": 751,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 188,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/bolivia/524317dc9240/bolivia.sprite.128.webp"
+    }
+  ]
 }

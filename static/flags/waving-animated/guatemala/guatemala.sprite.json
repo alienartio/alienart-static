@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./guatemala.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/guatemala/8f13050b8d0e/guatemala.sprite.png",
   "previewUrl": "./guatemala.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/guatemala/ddbe7e2c2137/guatemala.sprite.128.webp"
+    }
+  ]
 }

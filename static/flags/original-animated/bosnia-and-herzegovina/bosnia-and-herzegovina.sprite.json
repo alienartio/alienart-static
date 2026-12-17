@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./bosnia-and-herzegovina.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/bosnia-and-herzegovina/cc5e15c91c2b/bosnia-and-herzegovina.sprite.png",
   "previewUrl": "./bosnia-and-herzegovina.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/bosnia-and-herzegovina/75ef3ff4d349/bosnia-and-herzegovina.sprite.128.webp"
+    }
+  ]
 }

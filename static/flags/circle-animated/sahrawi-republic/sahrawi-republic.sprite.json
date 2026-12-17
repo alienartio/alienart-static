@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sahrawi-republic.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/sahrawi-republic/a3d92d87a99e/sahrawi-republic.sprite.png",
   "previewUrl": "./sahrawi-republic.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/sahrawi-republic/1e2491611edd/sahrawi-republic.sprite.128.webp"
+    }
+  ]
 }

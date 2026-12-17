@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./argentina.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/argentina/7479758adc55/argentina.sprite.png",
   "previewUrl": "./argentina.webp",
   "width": 819,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 205,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/argentina/5385529835db/argentina.sprite.128.webp"
+    }
+  ]
 }

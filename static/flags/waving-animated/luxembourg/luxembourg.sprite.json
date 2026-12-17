@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./luxembourg.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/luxembourg/e5619939300a/luxembourg.sprite.png",
   "previewUrl": "./luxembourg.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/luxembourg/c72cb9fa9686/luxembourg.sprite.128.webp"
+    }
+  ]
 }

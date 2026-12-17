@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./spain-ga.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/spain-ga/a4b08d9714d4/spain-ga.sprite.png",
   "previewUrl": "./spain-ga.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/spain-ga/db632a0cbb5f/spain-ga.sprite.128.webp"
+    }
+  ]
 }

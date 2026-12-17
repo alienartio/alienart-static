@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./uk-orkney-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/uk-orkney-islands/3ad73cefd489/uk-orkney-islands.sprite.png",
   "previewUrl": "./uk-orkney-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/uk-orkney-islands/f3fa61aa3edc/uk-orkney-islands.sprite.128.webp"
+    }
+  ]
 }

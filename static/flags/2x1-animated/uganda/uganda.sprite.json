@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./uganda.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/uganda/19fdb7c77661/uganda.sprite.png",
   "previewUrl": "./uganda.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/uganda/3b2c56231c1b/uganda.sprite.128.webp"
+    }
+  ]
 }

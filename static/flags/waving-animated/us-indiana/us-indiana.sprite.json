@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-indiana.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/us-indiana/4481dbec9ed0/us-indiana.sprite.png",
   "previewUrl": "./us-indiana.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/us-indiana/5960df5f0032/us-indiana.sprite.128.webp"
+    }
+  ]
 }

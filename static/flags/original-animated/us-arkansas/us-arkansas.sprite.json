@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-arkansas.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-arkansas/c440e25b6757/us-arkansas.sprite.png",
   "previewUrl": "./us-arkansas.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-arkansas/72cf9e2d0c37/us-arkansas.sprite.128.webp"
+    }
+  ]
 }

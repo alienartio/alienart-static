@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./monaco.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/monaco/74c45ba6c8d8/monaco.sprite.png",
   "previewUrl": "./monaco.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/monaco/7e27a983793e/monaco.sprite.128.webp"
+    }
+  ]
 }

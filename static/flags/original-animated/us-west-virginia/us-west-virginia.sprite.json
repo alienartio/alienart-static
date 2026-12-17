@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-west-virginia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-west-virginia/c9ffefec12cc/us-west-virginia.sprite.png",
   "previewUrl": "./us-west-virginia.webp",
   "width": 972,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 243,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-west-virginia/49462084f1e9/us-west-virginia.sprite.128.webp"
+    }
+  ]
 }

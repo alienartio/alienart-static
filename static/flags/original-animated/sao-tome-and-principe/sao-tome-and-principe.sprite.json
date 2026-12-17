@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sao-tome-and-principe.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/sao-tome-and-principe/27aa695b8a05/sao-tome-and-principe.sprite.png",
   "previewUrl": "./sao-tome-and-principe.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/sao-tome-and-principe/46f354607735/sao-tome-and-principe.sprite.128.webp"
+    }
+  ]
 }

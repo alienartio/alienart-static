@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-ohio.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-ohio/24c6f604e140/us-ohio.sprite.png",
   "previewUrl": "./us-ohio.webp",
   "width": 830,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 208,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-ohio/3517b2c44013/us-ohio.sprite.128.webp"
+    }
+  ]
 }

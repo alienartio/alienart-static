@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./gabon.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/gabon/c5cb0d2fd044/gabon.sprite.png",
   "previewUrl": "./gabon.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/gabon/ade2bd2efe03/gabon.sprite.128.webp"
+    }
+  ]
 }

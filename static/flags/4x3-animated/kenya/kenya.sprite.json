@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./kenya.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/kenya/2e8c17d9f3ed/kenya.sprite.png",
   "previewUrl": "./kenya.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/kenya/06aff3380803/kenya.sprite.128.webp"
+    }
+  ]
 }

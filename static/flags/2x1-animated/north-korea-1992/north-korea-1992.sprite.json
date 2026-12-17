@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./north-korea-1992.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/north-korea-1992/d03c92315db1/north-korea-1992.sprite.png",
   "previewUrl": "./north-korea-1992.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/north-korea-1992/71a4c0dfb01a/north-korea-1992.sprite.128.webp"
+    }
+  ]
 }

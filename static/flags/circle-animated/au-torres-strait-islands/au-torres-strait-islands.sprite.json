@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./au-torres-strait-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/au-torres-strait-islands/8f1be03b3304/au-torres-strait-islands.sprite.png",
   "previewUrl": "./au-torres-strait-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/au-torres-strait-islands/2342517dd8ce/au-torres-strait-islands.sprite.128.webp"
+    }
+  ]
 }

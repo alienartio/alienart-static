@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./hmong.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/hmong/343a7238f13f/hmong.sprite.png",
   "previewUrl": "./hmong.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/hmong/a0c69226c48f/hmong.sprite.128.webp"
+    }
+  ]
 }

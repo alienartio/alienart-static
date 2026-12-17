@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./liberia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/liberia/1c5a526138a5/liberia.sprite.png",
   "previewUrl": "./liberia.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/liberia/d21e6fb5e542/liberia.sprite.128.webp"
+    }
+  ]
 }

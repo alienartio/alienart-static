@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./italy-67.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/italy-67/cee6816e324a/italy-67.sprite.png",
   "previewUrl": "./italy-67.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/italy-67/f7718f922c0e/italy-67.sprite.128.webp"
+    }
+  ]
 }

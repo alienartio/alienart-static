@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./russia-ud.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/russia-ud/f816996bfe0e/russia-ud.sprite.png",
   "previewUrl": "./russia-ud.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/russia-ud/9becf3ca8284/russia-ud.sprite.128.webp"
+    }
+  ]
 }

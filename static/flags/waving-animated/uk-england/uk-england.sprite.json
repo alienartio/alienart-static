@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./uk-england.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/uk-england/3023b2fd50a1/uk-england.sprite.png",
   "previewUrl": "./uk-england.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/uk-england/c04246b8dd02/uk-england.sprite.128.webp"
+    }
+  ]
 }

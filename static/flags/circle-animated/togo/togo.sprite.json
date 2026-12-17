@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./togo.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/togo/1679a89643c5/togo.sprite.png",
   "previewUrl": "./togo.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/togo/7d4486c6c80f/togo.sprite.128.webp"
+    }
+  ]
 }

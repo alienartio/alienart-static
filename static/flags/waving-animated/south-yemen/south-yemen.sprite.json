@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./south-yemen.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/south-yemen/f5ed17fd6027/south-yemen.sprite.png",
   "previewUrl": "./south-yemen.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/south-yemen/9bc48c5b3967/south-yemen.sprite.128.webp"
+    }
+  ]
 }

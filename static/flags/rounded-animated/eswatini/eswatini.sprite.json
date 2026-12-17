@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./eswatini.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/eswatini/a1ec0e20a4b8/eswatini.sprite.png",
   "previewUrl": "./eswatini.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/eswatini/73c41bf5fd84/eswatini.sprite.128.webp"
+    }
+  ]
 }

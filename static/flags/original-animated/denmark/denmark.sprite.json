@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./denmark.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/denmark/3c1eba96edc3/denmark.sprite.png",
   "previewUrl": "./denmark.webp",
   "width": 677,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 169,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/denmark/895f4eaef6f9/denmark.sprite.128.webp"
+    }
+  ]
 }

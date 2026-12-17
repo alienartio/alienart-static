@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./au-wa.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/au-wa/7e0364fb3b8f/au-wa.sprite.png",
   "previewUrl": "./au-wa.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/au-wa/3b7537b92abe/au-wa.sprite.128.webp"
+    }
+  ]
 }

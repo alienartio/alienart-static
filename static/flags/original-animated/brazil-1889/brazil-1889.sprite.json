@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./brazil-1889.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/brazil-1889/b523bd60fa02/brazil-1889.sprite.png",
   "previewUrl": "./brazil-1889.webp",
   "width": 731,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 183,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/brazil-1889/2ca556922ff5/brazil-1889.sprite.128.webp"
+    }
+  ]
 }

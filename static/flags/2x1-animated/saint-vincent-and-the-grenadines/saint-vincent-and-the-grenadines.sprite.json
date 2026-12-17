@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./saint-vincent-and-the-grenadines.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/saint-vincent-and-the-grenadines/1317aca547f9/saint-vincent-and-the-grenadines.sprite.png",
   "previewUrl": "./saint-vincent-and-the-grenadines.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/saint-vincent-and-the-grenadines/c32392bb8f9d/saint-vincent-and-the-grenadines.sprite.128.webp"
+    }
+  ]
 }

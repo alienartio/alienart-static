@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./india-tg.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/india-tg/5db4e8f8e9ea/india-tg.sprite.png",
   "previewUrl": "./india-tg.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/india-tg/b76e4407e0bb/india-tg.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./samoa.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/samoa/37e6750bdd39/samoa.sprite.png",
   "previewUrl": "./samoa.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/samoa/f1543aa7eadd/samoa.sprite.128.webp"
+    }
+  ]
 }

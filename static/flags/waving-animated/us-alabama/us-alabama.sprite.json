@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-alabama.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/us-alabama/88f72f5e6983/us-alabama.sprite.png",
   "previewUrl": "./us-alabama.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/us-alabama/f82db2d7c11e/us-alabama.sprite.128.webp"
+    }
+  ]
 }

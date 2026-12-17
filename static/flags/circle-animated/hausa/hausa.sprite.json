@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./hausa.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/hausa/5394c17e464d/hausa.sprite.png",
   "previewUrl": "./hausa.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/hausa/063727b3e9b5/hausa.sprite.128.webp"
+    }
+  ]
 }

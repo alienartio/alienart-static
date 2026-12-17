@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./suriname.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/suriname/49cfb430aea1/suriname.sprite.png",
   "previewUrl": "./suriname.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/suriname/dce382800f7a/suriname.sprite.128.webp"
+    }
+  ]
 }

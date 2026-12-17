@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./polish-lithuanian-commonwealth.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/polish-lithuanian-commonwealth/02c6ab4e0683/polish-lithuanian-commonwealth.sprite.png",
   "previewUrl": "./polish-lithuanian-commonwealth.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/polish-lithuanian-commonwealth/516d555383be/polish-lithuanian-commonwealth.sprite.128.webp"
+    }
+  ]
 }

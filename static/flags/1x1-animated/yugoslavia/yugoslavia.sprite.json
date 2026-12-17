@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./yugoslavia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/yugoslavia/555111639311/yugoslavia.sprite.png",
   "previewUrl": "./yugoslavia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/yugoslavia/be09136069c4/yugoslavia.sprite.128.webp"
+    }
+  ]
 }

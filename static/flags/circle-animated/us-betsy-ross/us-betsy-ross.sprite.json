@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-betsy-ross.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/us-betsy-ross/4885852a6637/us-betsy-ross.sprite.png",
   "previewUrl": "./us-betsy-ross.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/us-betsy-ross/3791af5c65cd/us-betsy-ross.sprite.128.webp"
+    }
+  ]
 }

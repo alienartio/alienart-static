@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-new-hampshire.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-new-hampshire/2cc36b44dc5c/us-new-hampshire.sprite.png",
   "previewUrl": "./us-new-hampshire.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-new-hampshire/66e68681ac47/us-new-hampshire.sprite.128.webp"
+    }
+  ]
 }

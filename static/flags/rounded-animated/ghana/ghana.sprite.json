@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./ghana.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/ghana/5b4bd8ed6a63/ghana.sprite.png",
   "previewUrl": "./ghana.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/ghana/a3eb32307916/ghana.sprite.128.webp"
+    }
+  ]
 }

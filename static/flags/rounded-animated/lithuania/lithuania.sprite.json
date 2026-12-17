@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./lithuania.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/lithuania/1dca37b921fe/lithuania.sprite.png",
   "previewUrl": "./lithuania.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/lithuania/f3b280efe3ab/lithuania.sprite.128.webp"
+    }
+  ]
 }

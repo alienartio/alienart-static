@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./libya.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/libya/3ecbbfe4a6f0/libya.sprite.png",
   "previewUrl": "./libya.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/libya/d2427808238f/libya.sprite.128.webp"
+    }
+  ]
 }

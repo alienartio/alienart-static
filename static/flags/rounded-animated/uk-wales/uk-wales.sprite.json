@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./uk-wales.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/uk-wales/b10dc03e65f3/uk-wales.sprite.png",
   "previewUrl": "./uk-wales.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/uk-wales/f027d873b669/uk-wales.sprite.128.webp"
+    }
+  ]
 }

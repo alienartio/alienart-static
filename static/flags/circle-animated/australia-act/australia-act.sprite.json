@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./australia-act.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/australia-act/6366b042b96d/australia-act.sprite.png",
   "previewUrl": "./australia-act.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/australia-act/c7f878518c03/australia-act.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./maratha-empire.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/maratha-empire/da902a6e6f6b/maratha-empire.sprite.png",
   "previewUrl": "./maratha-empire.webp",
   "width": 1097,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 274,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/maratha-empire/f7e0a3357338/maratha-empire.sprite.128.webp"
+    }
+  ]
 }

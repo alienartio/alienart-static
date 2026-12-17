@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./philippines.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/philippines/ba55616a9824/philippines.sprite.png",
   "previewUrl": "./philippines.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/philippines/15bd80095d80/philippines.sprite.128.webp"
+    }
+  ]
 }

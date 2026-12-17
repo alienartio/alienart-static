@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./northern-cyprus.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/northern-cyprus/8df33c0f978a/northern-cyprus.sprite.png",
   "previewUrl": "./northern-cyprus.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/northern-cyprus/f40245245def/northern-cyprus.sprite.128.webp"
+    }
+  ]
 }

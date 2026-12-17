@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./east-germany.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/east-germany/4d1d124a3ab7/east-germany.sprite.png",
   "previewUrl": "./east-germany.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/east-germany/faf35e49e167/east-germany.sprite.128.webp"
+    }
+  ]
 }

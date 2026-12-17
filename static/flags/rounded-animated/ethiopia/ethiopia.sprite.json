@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./ethiopia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/ethiopia/dc75e37806ef/ethiopia.sprite.png",
   "previewUrl": "./ethiopia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/ethiopia/df79f99688c3/ethiopia.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./panama.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/panama/f0f6c84bd6fc/panama.sprite.png",
   "previewUrl": "./panama.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/panama/85fffa446482/panama.sprite.128.webp"
+    }
+  ]
 }

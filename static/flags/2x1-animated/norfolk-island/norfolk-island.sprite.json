@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./norfolk-island.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/norfolk-island/08f4b1a6bd65/norfolk-island.sprite.png",
   "previewUrl": "./norfolk-island.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/norfolk-island/cae6aa0ac603/norfolk-island.sprite.128.webp"
+    }
+  ]
 }

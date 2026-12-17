@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./uk-scotland.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/uk-scotland/b1e35a8c3bd6/uk-scotland.sprite.png",
   "previewUrl": "./uk-scotland.webp",
   "width": 853,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 213,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/uk-scotland/5781d1689001/uk-scotland.sprite.128.webp"
+    }
+  ]
 }

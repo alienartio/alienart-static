@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./burundi.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/burundi/d072e4b63226/burundi.sprite.png",
   "previewUrl": "./burundi.webp",
   "width": 853,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 213,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/burundi/b0d053ce4391/burundi.sprite.128.webp"
+    }
+  ]
 }

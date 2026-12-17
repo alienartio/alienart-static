@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./saudi-arabia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/saudi-arabia/2b3f076cd0a8/saudi-arabia.sprite.png",
   "previewUrl": "./saudi-arabia.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/saudi-arabia/e79a2e7698d6/saudi-arabia.sprite.128.webp"
+    }
+  ]
 }

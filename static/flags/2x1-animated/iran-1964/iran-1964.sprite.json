@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./iran-1964.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/iran-1964/8dd7378488f3/iran-1964.sprite.png",
   "previewUrl": "./iran-1964.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/iran-1964/34eb12d27051/iran-1964.sprite.128.webp"
+    }
+  ]
 }

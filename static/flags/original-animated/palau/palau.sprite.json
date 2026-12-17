@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./palau.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/palau/c29cfab16598/palau.sprite.png",
   "previewUrl": "./palau.webp",
   "width": 819,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 205,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/palau/5722f5df5578/palau.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./new-caledonia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/new-caledonia/7ebf92392642/new-caledonia.sprite.png",
   "previewUrl": "./new-caledonia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/new-caledonia/a330da6a8ad1/new-caledonia.sprite.128.webp"
+    }
+  ]
 }

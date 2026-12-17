@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./serbia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/serbia/7a0a040f228e/serbia.sprite.png",
   "previewUrl": "./serbia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/serbia/dd037bd98c7e/serbia.sprite.128.webp"
+    }
+  ]
 }

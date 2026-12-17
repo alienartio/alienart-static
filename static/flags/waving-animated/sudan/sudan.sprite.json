@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sudan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/sudan/065fb2690518/sudan.sprite.png",
   "previewUrl": "./sudan.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/sudan/77be5d306b07/sudan.sprite.128.webp"
+    }
+  ]
 }

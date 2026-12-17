@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-maryland.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-maryland/f6efcc8a3830/us-maryland.sprite.png",
   "previewUrl": "./us-maryland.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-maryland/b07f7396a86f/us-maryland.sprite.128.webp"
+    }
+  ]
 }

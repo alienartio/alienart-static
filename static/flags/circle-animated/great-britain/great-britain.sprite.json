@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./great-britain.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/great-britain/097198399019/great-britain.sprite.png",
   "previewUrl": "./great-britain.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/great-britain/51eef33a3a8f/great-britain.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./south-vietnam.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/south-vietnam/28eef234bbb4/south-vietnam.sprite.png",
   "previewUrl": "./south-vietnam.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/south-vietnam/ea66892c2e4c/south-vietnam.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./timor-leste.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/timor-leste/038e0afca1f9/timor-leste.sprite.png",
   "previewUrl": "./timor-leste.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/timor-leste/f39c91d868bf/timor-leste.sprite.128.webp"
+    }
+  ]
 }

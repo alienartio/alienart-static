@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./american-samoa.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/american-samoa/8596c5b4bf16/american-samoa.sprite.png",
   "previewUrl": "./american-samoa.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/american-samoa/4e6e31523d59/american-samoa.sprite.128.webp"
+    }
+  ]
 }

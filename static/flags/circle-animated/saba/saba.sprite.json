@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./saba.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/saba/2b9399a1f564/saba.sprite.png",
   "previewUrl": "./saba.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/saba/001f97939287/saba.sprite.128.webp"
+    }
+  ]
 }

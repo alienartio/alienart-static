@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./nigeria.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/nigeria/bdc3487ed715/nigeria.sprite.png",
   "previewUrl": "./nigeria.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/nigeria/1f7eb6d85c90/nigeria.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./el-salvador.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/el-salvador/3293150ee628/el-salvador.sprite.png",
   "previewUrl": "./el-salvador.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/el-salvador/4680e1d2bb67/el-salvador.sprite.128.webp"
+    }
+  ]
 }

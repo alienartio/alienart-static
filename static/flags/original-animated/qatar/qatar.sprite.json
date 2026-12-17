@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./qatar.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/qatar/9130793d9940/qatar.sprite.png",
   "previewUrl": "./qatar.webp",
   "width": 1303,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 326,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/qatar/a69d5160d527/qatar.sprite.128.webp"
+    }
+  ]
 }

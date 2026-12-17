@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./germany-1867.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/germany-1867/86f3695496d2/germany-1867.sprite.png",
   "previewUrl": "./germany-1867.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/germany-1867/f055af0c5378/germany-1867.sprite.128.webp"
+    }
+  ]
 }

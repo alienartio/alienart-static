@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./malawi.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/malawi/3420be76e777/malawi.sprite.png",
   "previewUrl": "./malawi.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/malawi/f84d8e0b9f56/malawi.sprite.128.webp"
+    }
+  ]
 }

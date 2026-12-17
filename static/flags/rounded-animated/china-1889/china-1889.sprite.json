@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./china-1889.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/china-1889/17749ea68c7d/china-1889.sprite.png",
   "previewUrl": "./china-1889.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/china-1889/89f5e6c1c4ab/china-1889.sprite.128.webp"
+    }
+  ]
 }

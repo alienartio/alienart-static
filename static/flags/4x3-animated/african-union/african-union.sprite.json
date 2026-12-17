@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./african-union.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/african-union/05425dd45010/african-union.sprite.png",
   "previewUrl": "./african-union.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/african-union/0e2e7522fbc4/african-union.sprite.128.webp"
+    }
+  ]
 }

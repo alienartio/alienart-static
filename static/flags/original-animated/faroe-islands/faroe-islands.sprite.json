@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./faroe-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/faroe-islands/02289d495924/faroe-islands.sprite.png",
   "previewUrl": "./faroe-islands.webp",
   "width": 704,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 176,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/faroe-islands/52ab2674e667/faroe-islands.sprite.128.webp"
+    }
+  ]
 }

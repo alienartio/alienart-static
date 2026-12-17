@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./greenland.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/greenland/c417fafedc81/greenland.sprite.png",
   "previewUrl": "./greenland.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/greenland/90007e8b62c0/greenland.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./anguilla.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/anguilla/f405f8059202/anguilla.sprite.png",
   "previewUrl": "./anguilla.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/anguilla/02d7f1a7016c/anguilla.sprite.128.webp"
+    }
+  ]
 }

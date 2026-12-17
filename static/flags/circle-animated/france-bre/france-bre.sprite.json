@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./france-bre.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/france-bre/8d383cacf684/france-bre.sprite.png",
   "previewUrl": "./france-bre.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/france-bre/82c97986dd27/france-bre.sprite.128.webp"
+    }
+  ]
 }

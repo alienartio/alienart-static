@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./french-polynesia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/french-polynesia/2ea1e0f85ea3/french-polynesia.sprite.png",
   "previewUrl": "./french-polynesia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/french-polynesia/c299e45fb9da/french-polynesia.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./israel.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/israel/b5a7d340f94c/israel.sprite.png",
   "previewUrl": "./israel.webp",
   "width": 704,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 176,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/israel/0159e8ab2369/israel.sprite.128.webp"
+    }
+  ]
 }

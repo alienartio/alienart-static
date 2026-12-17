@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./montserrat.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/montserrat/93053e3691d5/montserrat.sprite.png",
   "previewUrl": "./montserrat.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/montserrat/3676027cfdb3/montserrat.sprite.128.webp"
+    }
+  ]
 }

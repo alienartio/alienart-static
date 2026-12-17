@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./curacao.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/curacao/43c5c6d622d2/curacao.sprite.png",
   "previewUrl": "./curacao.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/curacao/38ba7003b4d1/curacao.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./north-macedonia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/north-macedonia/55a3b6efd5ed/north-macedonia.sprite.png",
   "previewUrl": "./north-macedonia.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/north-macedonia/39d5e6473df7/north-macedonia.sprite.128.webp"
+    }
+  ]
 }

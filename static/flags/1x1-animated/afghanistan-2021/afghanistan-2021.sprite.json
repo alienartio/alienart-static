@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./afghanistan-2021.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/afghanistan-2021/dbba90e558c2/afghanistan-2021.sprite.png",
   "previewUrl": "./afghanistan-2021.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/afghanistan-2021/99fa8245bc49/afghanistan-2021.sprite.128.webp"
+    }
+  ]
 }

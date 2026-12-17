@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./west-indies.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/west-indies/c1bab71c8631/west-indies.sprite.png",
   "previewUrl": "./west-indies.webp",
   "width": 767,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/west-indies/c115b32fb2bc/west-indies.sprite.128.webp"
+    }
+  ]
 }

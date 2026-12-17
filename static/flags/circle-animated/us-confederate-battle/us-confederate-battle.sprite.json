@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-confederate-battle.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/us-confederate-battle/1a14f23e53c7/us-confederate-battle.sprite.png",
   "previewUrl": "./us-confederate-battle.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/us-confederate-battle/d9cf6ff9b062/us-confederate-battle.sprite.128.webp"
+    }
+  ]
 }

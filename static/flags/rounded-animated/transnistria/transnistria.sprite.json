@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./transnistria.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/transnistria/30ba854623aa/transnistria.sprite.png",
   "previewUrl": "./transnistria.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/transnistria/4bb6e8f54508/transnistria.sprite.128.webp"
+    }
+  ]
 }

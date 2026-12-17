@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./poland.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/poland/39b54b5ec0b0/poland.sprite.png",
   "previewUrl": "./poland.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/poland/ac5a62a65802/poland.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./botswana.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/botswana/e5591544e7f6/botswana.sprite.png",
   "previewUrl": "./botswana.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/botswana/57514f52663e/botswana.sprite.128.webp"
+    }
+  ]
 }

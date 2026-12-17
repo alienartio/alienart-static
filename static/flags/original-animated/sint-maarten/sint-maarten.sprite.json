@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sint-maarten.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/sint-maarten/42f49da5905b/sint-maarten.sprite.png",
   "previewUrl": "./sint-maarten.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/sint-maarten/0d9fcf6d8673/sint-maarten.sprite.128.webp"
+    }
+  ]
 }

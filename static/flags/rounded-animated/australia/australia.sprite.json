@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./australia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/australia/f53605c255bd/australia.sprite.png",
   "previewUrl": "./australia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/australia/73b3da89891f/australia.sprite.128.webp"
+    }
+  ]
 }

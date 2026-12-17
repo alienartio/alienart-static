@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./mayotte.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/mayotte/779c69e9de19/mayotte.sprite.png",
   "previewUrl": "./mayotte.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/mayotte/53be5b2f437a/mayotte.sprite.128.webp"
+    }
+  ]
 }

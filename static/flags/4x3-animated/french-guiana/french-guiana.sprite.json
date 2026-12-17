@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./french-guiana.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/french-guiana/2d39353b688d/french-guiana.sprite.png",
   "previewUrl": "./french-guiana.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/french-guiana/532a64d3b98f/french-guiana.sprite.128.webp"
+    }
+  ]
 }

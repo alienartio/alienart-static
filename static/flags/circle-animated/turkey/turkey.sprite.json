@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./turkey.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/turkey/47197492ded7/turkey.sprite.png",
   "previewUrl": "./turkey.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/turkey/b4f499652d5d/turkey.sprite.128.webp"
+    }
+  ]
 }

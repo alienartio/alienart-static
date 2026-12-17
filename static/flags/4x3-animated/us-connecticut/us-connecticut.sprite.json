@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-connecticut.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-connecticut/a74607e31ffd/us-connecticut.sprite.png",
   "previewUrl": "./us-connecticut.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-connecticut/3f61180878ad/us-connecticut.sprite.128.webp"
+    }
+  ]
 }

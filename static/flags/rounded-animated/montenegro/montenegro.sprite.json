@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./montenegro.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/montenegro/1d2ba7885411/montenegro.sprite.png",
   "previewUrl": "./montenegro.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/montenegro/3e0a878e8b10/montenegro.sprite.128.webp"
+    }
+  ]
 }

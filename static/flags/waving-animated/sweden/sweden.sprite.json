@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sweden.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/sweden/d739be654d6c/sweden.sprite.png",
   "previewUrl": "./sweden.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/sweden/23a000962685/sweden.sprite.128.webp"
+    }
+  ]
 }

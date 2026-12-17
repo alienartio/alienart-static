@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./austria.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/austria/9a8e983d7189/austria.sprite.png",
   "previewUrl": "./austria.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/austria/c1fb28d82601/austria.sprite.128.webp"
+    }
+  ]
 }

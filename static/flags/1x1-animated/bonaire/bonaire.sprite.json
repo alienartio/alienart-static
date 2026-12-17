@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./bonaire.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/bonaire/790c3f9a90d6/bonaire.sprite.png",
   "previewUrl": "./bonaire.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/bonaire/0e4b00fc0294/bonaire.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./lesotho.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/lesotho/3a3c729896f5/lesotho.sprite.png",
   "previewUrl": "./lesotho.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/lesotho/70f392915a28/lesotho.sprite.128.webp"
+    }
+  ]
 }

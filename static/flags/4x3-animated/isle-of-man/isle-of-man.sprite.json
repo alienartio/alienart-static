@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./isle-of-man.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/isle-of-man/c2a43078b94d/isle-of-man.sprite.png",
   "previewUrl": "./isle-of-man.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/isle-of-man/562849f83dd8/isle-of-man.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./saint-barthelemy.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/saint-barthelemy/dc3db3a4c2df/saint-barthelemy.sprite.png",
   "previewUrl": "./saint-barthelemy.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/saint-barthelemy/e1b5010e3cf0/saint-barthelemy.sprite.128.webp"
+    }
+  ]
 }

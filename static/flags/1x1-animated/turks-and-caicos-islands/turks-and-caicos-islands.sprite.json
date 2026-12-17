@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./turks-and-caicos-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/turks-and-caicos-islands/66139f8123d3/turks-and-caicos-islands.sprite.png",
   "previewUrl": "./turks-and-caicos-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/turks-and-caicos-islands/da8c6d340cad/turks-and-caicos-islands.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./singapore.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/singapore/214bc4290ea8/singapore.sprite.png",
   "previewUrl": "./singapore.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/singapore/4e36e5cb0ff5/singapore.sprite.128.webp"
+    }
+  ]
 }

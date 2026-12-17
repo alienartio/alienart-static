@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-washington.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-washington/aab4dac91b81/us-washington.sprite.png",
   "previewUrl": "./us-washington.webp",
   "width": 510,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-washington/28e552f6f0e1/us-washington.sprite.128.webp"
+    }
+  ]
 }

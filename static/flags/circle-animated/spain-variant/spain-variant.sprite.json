@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./spain-variant.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/spain-variant/939ad1ea7d42/spain-variant.sprite.png",
   "previewUrl": "./spain-variant.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/spain-variant/6a2e9e62d398/spain-variant.sprite.128.webp"
+    }
+  ]
 }

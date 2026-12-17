@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sierra-leone.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/sierra-leone/60051e751d47/sierra-leone.sprite.png",
   "previewUrl": "./sierra-leone.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/sierra-leone/9dd8a2e76b6a/sierra-leone.sprite.128.webp"
+    }
+  ]
 }

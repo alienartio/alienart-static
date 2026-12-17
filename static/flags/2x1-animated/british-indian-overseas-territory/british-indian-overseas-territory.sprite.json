@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./british-indian-overseas-territory.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/british-indian-overseas-territory/cf331dae01c4/british-indian-overseas-territory.sprite.png",
   "previewUrl": "./british-indian-overseas-territory.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/british-indian-overseas-territory/f676d77a4cf9/british-indian-overseas-territory.sprite.128.webp"
+    }
+  ]
 }

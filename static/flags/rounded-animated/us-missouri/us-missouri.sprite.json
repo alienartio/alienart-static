@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-missouri.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-missouri/920998cc6b6e/us-missouri.sprite.png",
   "previewUrl": "./us-missouri.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-missouri/fbd708817c1b/us-missouri.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./slovenia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/slovenia/4e1ca9779d27/slovenia.sprite.png",
   "previewUrl": "./slovenia.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/slovenia/7a1002344d40/slovenia.sprite.128.webp"
+    }
+  ]
 }

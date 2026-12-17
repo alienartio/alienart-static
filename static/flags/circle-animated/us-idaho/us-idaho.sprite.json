@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-idaho.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/us-idaho/106ff6923af9/us-idaho.sprite.png",
   "previewUrl": "./us-idaho.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/us-idaho/8c5157a9e48d/us-idaho.sprite.128.webp"
+    }
+  ]
 }

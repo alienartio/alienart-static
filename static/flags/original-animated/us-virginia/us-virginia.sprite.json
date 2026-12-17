@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-virginia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-virginia/49039194772d/us-virginia.sprite.png",
   "previewUrl": "./us-virginia.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-virginia/e85e344c90dc/us-virginia.sprite.128.webp"
+    }
+  ]
 }

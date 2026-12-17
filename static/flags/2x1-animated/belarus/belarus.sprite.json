@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./belarus.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/belarus/df500124f5c0/belarus.sprite.png",
   "previewUrl": "./belarus.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/belarus/f60a1d3facf1/belarus.sprite.128.webp"
+    }
+  ]
 }

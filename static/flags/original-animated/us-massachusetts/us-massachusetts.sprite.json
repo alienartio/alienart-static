@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-massachusetts.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-massachusetts/debe136febcb/us-massachusetts.sprite.png",
   "previewUrl": "./us-massachusetts.webp",
   "width": 853,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 213,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-massachusetts/cd8e5a2aa8e9/us-massachusetts.sprite.128.webp"
+    }
+  ]
 }

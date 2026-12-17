@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./netherlands-fr.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/netherlands-fr/beb7e161b9b6/netherlands-fr.sprite.png",
   "previewUrl": "./netherlands-fr.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/netherlands-fr/62f619832bf2/netherlands-fr.sprite.128.webp"
+    }
+  ]
 }

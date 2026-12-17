@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./canary-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/canary-islands/ffc40eb475e7/canary-islands.sprite.png",
   "previewUrl": "./canary-islands.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/canary-islands/61332989d60b/canary-islands.sprite.128.webp"
+    }
+  ]
 }

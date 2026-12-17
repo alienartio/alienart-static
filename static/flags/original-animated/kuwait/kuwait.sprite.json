@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./kuwait.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/kuwait/0fa9ddfad2f2/kuwait.sprite.png",
   "previewUrl": "./kuwait.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/kuwait/70e3ff5b0038/kuwait.sprite.128.webp"
+    }
+  ]
 }

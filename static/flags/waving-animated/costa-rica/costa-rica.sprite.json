@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./costa-rica.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/costa-rica/c009b8cbc449/costa-rica.sprite.png",
   "previewUrl": "./costa-rica.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/costa-rica/0afa89066ef5/costa-rica.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./north-korea.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/north-korea/f7fe1a78a111/north-korea.sprite.png",
   "previewUrl": "./north-korea.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/north-korea/3721414f0643/north-korea.sprite.128.webp"
+    }
+  ]
 }

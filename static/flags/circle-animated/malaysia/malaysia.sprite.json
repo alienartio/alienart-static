@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./malaysia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/malaysia/952f85167aa4/malaysia.sprite.png",
   "previewUrl": "./malaysia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/malaysia/2b324034b408/malaysia.sprite.128.webp"
+    }
+  ]
 }

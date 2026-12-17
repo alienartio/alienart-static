@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./solomon-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/solomon-islands/6a727fdda814/solomon-islands.sprite.png",
   "previewUrl": "./solomon-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/solomon-islands/a4a9eb4a34a8/solomon-islands.sprite.128.webp"
+    }
+  ]
 }

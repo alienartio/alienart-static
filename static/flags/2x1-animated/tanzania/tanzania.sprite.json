@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./tanzania.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/tanzania/3a69d9840048/tanzania.sprite.png",
   "previewUrl": "./tanzania.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/tanzania/a548c4656132/tanzania.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./san-marino.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/san-marino/34e9ef377731/san-marino.sprite.png",
   "previewUrl": "./san-marino.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/san-marino/4da205ddb028/san-marino.sprite.128.webp"
+    }
+  ]
 }

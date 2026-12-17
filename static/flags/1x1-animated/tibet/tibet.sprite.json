@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./tibet.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/tibet/a20dcf1f6068/tibet.sprite.png",
   "previewUrl": "./tibet.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/tibet/73db9cd1bb83/tibet.sprite.128.webp"
+    }
+  ]
 }

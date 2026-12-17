@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./russia-1858.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/russia-1858/bd7d05fd5553/russia-1858.sprite.png",
   "previewUrl": "./russia-1858.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/russia-1858/ddb3a82e74e7/russia-1858.sprite.128.webp"
+    }
+  ]
 }

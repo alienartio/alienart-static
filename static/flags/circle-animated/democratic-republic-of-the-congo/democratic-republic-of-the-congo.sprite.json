@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./democratic-republic-of-the-congo.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/democratic-republic-of-the-congo/8af800d8aafa/democratic-republic-of-the-congo.sprite.png",
   "previewUrl": "./democratic-republic-of-the-congo.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/democratic-republic-of-the-congo/dd911d13661d/democratic-republic-of-the-congo.sprite.128.webp"
+    }
+  ]
 }

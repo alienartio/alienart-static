@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-north-carolina.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-north-carolina/cd91afb3ef20/us-north-carolina.sprite.png",
   "previewUrl": "./us-north-carolina.webp",
   "width": 769,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-north-carolina/1d77ccd53d48/us-north-carolina.sprite.128.webp"
+    }
+  ]
 }

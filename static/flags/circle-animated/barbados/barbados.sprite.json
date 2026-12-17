@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./barbados.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/barbados/4f0f4dc6ad13/barbados.sprite.png",
   "previewUrl": "./barbados.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/barbados/904ff8afec4b/barbados.sprite.128.webp"
+    }
+  ]
 }

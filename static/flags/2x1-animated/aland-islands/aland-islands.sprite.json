@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./aland-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/aland-islands/a57dd2a08368/aland-islands.sprite.png",
   "previewUrl": "./aland-islands.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/aland-islands/242746bc5060/aland-islands.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-pennsylvania.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-pennsylvania/375425b3c9cd/us-pennsylvania.sprite.png",
   "previewUrl": "./us-pennsylvania.webp",
   "width": 701,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 175,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-pennsylvania/df486aa35658/us-pennsylvania.sprite.128.webp"
+    }
+  ]
 }

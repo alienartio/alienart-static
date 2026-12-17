@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./guadeloupe.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/guadeloupe/25366fdbea81/guadeloupe.sprite.png",
   "previewUrl": "./guadeloupe.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/guadeloupe/68ca3a7a3f9a/guadeloupe.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-south-carolina.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/us-south-carolina/5f4ee81a5691/us-south-carolina.sprite.png",
   "previewUrl": "./us-south-carolina.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/us-south-carolina/7e7c57947a60/us-south-carolina.sprite.128.webp"
+    }
+  ]
 }

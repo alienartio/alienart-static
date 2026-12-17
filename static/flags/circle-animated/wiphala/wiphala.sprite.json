@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./wiphala.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/wiphala/5e6accb4ff72/wiphala.sprite.png",
   "previewUrl": "./wiphala.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/wiphala/dac96319331b/wiphala.sprite.128.webp"
+    }
+  ]
 }

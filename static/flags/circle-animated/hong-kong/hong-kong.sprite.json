@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./hong-kong.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/hong-kong/5eae9cfaee61/hong-kong.sprite.png",
   "previewUrl": "./hong-kong.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/hong-kong/a229e4627a2f/hong-kong.sprite.128.webp"
+    }
+  ]
 }

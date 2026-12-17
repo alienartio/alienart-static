@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./azerbaijan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/azerbaijan/6406ad2751d2/azerbaijan.sprite.png",
   "previewUrl": "./azerbaijan.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/azerbaijan/301fd889f319/azerbaijan.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./vietnam.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/vietnam/554b387bf77a/vietnam.sprite.png",
   "previewUrl": "./vietnam.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/vietnam/8c2bc845ff3c/vietnam.sprite.128.webp"
+    }
+  ]
 }

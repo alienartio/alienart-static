@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./guinea.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/guinea/66cb3bb5571f/guinea.sprite.png",
   "previewUrl": "./guinea.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/guinea/a8f080944a81/guinea.sprite.128.webp"
+    }
+  ]
 }

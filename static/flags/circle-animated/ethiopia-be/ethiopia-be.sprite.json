@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./ethiopia-be.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/ethiopia-be/95cfad1f1862/ethiopia-be.sprite.png",
   "previewUrl": "./ethiopia-be.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/ethiopia-be/47a77c358235/ethiopia-be.sprite.128.webp"
+    }
+  ]
 }

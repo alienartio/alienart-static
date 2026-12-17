@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./namibia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/namibia/7e065718b0b4/namibia.sprite.png",
   "previewUrl": "./namibia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/namibia/19a6b5fc0236/namibia.sprite.128.webp"
+    }
+  ]
 }

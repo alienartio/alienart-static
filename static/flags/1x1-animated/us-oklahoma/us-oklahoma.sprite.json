@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-oklahoma.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-oklahoma/f092035fe375/us-oklahoma.sprite.png",
   "previewUrl": "./us-oklahoma.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-oklahoma/a0b100cd479d/us-oklahoma.sprite.128.webp"
+    }
+  ]
 }

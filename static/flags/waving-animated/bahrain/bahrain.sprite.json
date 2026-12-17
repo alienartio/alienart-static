@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./bahrain.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/bahrain/0bf1fd060b5c/bahrain.sprite.png",
   "previewUrl": "./bahrain.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/bahrain/e50ddc8082ee/bahrain.sprite.128.webp"
+    }
+  ]
 }

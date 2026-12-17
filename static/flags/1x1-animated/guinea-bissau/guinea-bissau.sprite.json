@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./guinea-bissau.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/guinea-bissau/59291d3df8bf/guinea-bissau.sprite.png",
   "previewUrl": "./guinea-bissau.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/guinea-bissau/a44955e286b9/guinea-bissau.sprite.128.webp"
+    }
+  ]
 }

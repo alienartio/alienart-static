@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./ireland.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/ireland/50ecd1e6a2f9/ireland.sprite.png",
   "previewUrl": "./ireland.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/ireland/dfc9dab96de2/ireland.sprite.128.webp"
+    }
+  ]
 }

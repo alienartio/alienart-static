@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./myanmar.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/myanmar/65663235d82f/myanmar.sprite.png",
   "previewUrl": "./myanmar.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/myanmar/5ccb3462cc53/myanmar.sprite.128.webp"
+    }
+  ]
 }

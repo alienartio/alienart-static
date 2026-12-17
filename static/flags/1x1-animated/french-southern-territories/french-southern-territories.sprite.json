@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./french-southern-territories.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/french-southern-territories/75123f013a7d/french-southern-territories.sprite.png",
   "previewUrl": "./french-southern-territories.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/french-southern-territories/b79e747b8cea/french-southern-territories.sprite.128.webp"
+    }
+  ]
 }

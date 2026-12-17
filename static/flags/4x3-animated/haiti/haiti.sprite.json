@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./haiti.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/haiti/ee90a4e55870/haiti.sprite.png",
   "previewUrl": "./haiti.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/haiti/3a53f973155d/haiti.sprite.128.webp"
+    }
+  ]
 }

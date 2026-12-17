@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./lebanon.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/lebanon/f24f7dbba0ed/lebanon.sprite.png",
   "previewUrl": "./lebanon.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/lebanon/c1851eedf690/lebanon.sprite.128.webp"
+    }
+  ]
 }

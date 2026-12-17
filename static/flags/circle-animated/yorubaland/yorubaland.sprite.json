@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./yorubaland.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/yorubaland/f84a0c1884e1/yorubaland.sprite.png",
   "previewUrl": "./yorubaland.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/yorubaland/e5bab7f1e217/yorubaland.sprite.128.webp"
+    }
+  ]
 }

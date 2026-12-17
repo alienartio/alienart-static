@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./saint-kitts-and-nevis.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/saint-kitts-and-nevis/9dd2a2329141/saint-kitts-and-nevis.sprite.png",
   "previewUrl": "./saint-kitts-and-nevis.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/saint-kitts-and-nevis/d82a48524ea6/saint-kitts-and-nevis.sprite.128.webp"
+    }
+  ]
 }

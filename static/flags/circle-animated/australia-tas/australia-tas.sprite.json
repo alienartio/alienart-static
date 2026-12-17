@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./australia-tas.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/australia-tas/015783215728/australia-tas.sprite.png",
   "previewUrl": "./australia-tas.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/australia-tas/69502ed995d8/australia-tas.sprite.128.webp"
+    }
+  ]
 }

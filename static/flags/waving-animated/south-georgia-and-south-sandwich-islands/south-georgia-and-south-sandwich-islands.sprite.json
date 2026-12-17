@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./south-georgia-and-south-sandwich-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/south-georgia-and-south-sandwich-islands/7c106ddb7f53/south-georgia-and-south-sandwich-islands.sprite.png",
   "previewUrl": "./south-georgia-and-south-sandwich-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/south-georgia-and-south-sandwich-islands/ed4859979fe7/south-georgia-and-south-sandwich-islands.sprite.128.webp"
+    }
+  ]
 }

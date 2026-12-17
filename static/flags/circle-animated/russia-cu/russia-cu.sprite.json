@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./russia-cu.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/russia-cu/c3dfee4e54d6/russia-cu.sprite.png",
   "previewUrl": "./russia-cu.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/russia-cu/5c28dba081fb/russia-cu.sprite.128.webp"
+    }
+  ]
 }

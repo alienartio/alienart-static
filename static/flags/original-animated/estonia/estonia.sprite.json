@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./estonia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/estonia/5b5e7ca521ca/estonia.sprite.png",
   "previewUrl": "./estonia.webp",
   "width": 805,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 201,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/estonia/a03f07969034/estonia.sprite.128.webp"
+    }
+  ]
 }

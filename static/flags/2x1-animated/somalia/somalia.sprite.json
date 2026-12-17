@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./somalia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/somalia/bb042ba88bc8/somalia.sprite.png",
   "previewUrl": "./somalia.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/somalia/b2408bef5161/somalia.sprite.128.webp"
+    }
+  ]
 }

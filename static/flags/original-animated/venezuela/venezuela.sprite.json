@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./venezuela.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/venezuela/92b2cc9ab11a/venezuela.sprite.png",
   "previewUrl": "./venezuela.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/venezuela/69227082345d/venezuela.sprite.128.webp"
+    }
+  ]
 }

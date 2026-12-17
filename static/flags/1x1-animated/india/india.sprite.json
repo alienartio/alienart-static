@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./india.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/india/c4c3f8442edd/india.sprite.png",
   "previewUrl": "./india.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/india/cb626c49c3f3/india.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./tokugawa-shogunate.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/tokugawa-shogunate/484f24682de9/tokugawa-shogunate.sprite.png",
   "previewUrl": "./tokugawa-shogunate.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/tokugawa-shogunate/c7559fa432a9/tokugawa-shogunate.sprite.128.webp"
+    }
+  ]
 }

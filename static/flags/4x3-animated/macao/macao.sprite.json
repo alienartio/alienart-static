@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./macao.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/macao/ba4b5ba91e1c/macao.sprite.png",
   "previewUrl": "./macao.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/macao/a823f24ad4d2/macao.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./guernsey.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/guernsey/ce61c4631b4a/guernsey.sprite.png",
   "previewUrl": "./guernsey.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/guernsey/1c5e3687dbf4/guernsey.sprite.128.webp"
+    }
+  ]
 }

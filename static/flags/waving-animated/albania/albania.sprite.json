@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./albania.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/albania/a191f53d21ae/albania.sprite.png",
   "previewUrl": "./albania.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/albania/f262eb533dd3/albania.sprite.128.webp"
+    }
+  ]
 }

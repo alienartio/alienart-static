@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./liechtenstein.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/liechtenstein/c51e40276aa0/liechtenstein.sprite.png",
   "previewUrl": "./liechtenstein.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/liechtenstein/1218df7d84ee/liechtenstein.sprite.128.webp"
+    }
+  ]
 }

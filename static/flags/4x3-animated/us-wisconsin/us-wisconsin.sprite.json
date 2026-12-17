@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-wisconsin.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-wisconsin/78cbe6b345fd/us-wisconsin.sprite.png",
   "previewUrl": "./us-wisconsin.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-wisconsin/c118e1a98605/us-wisconsin.sprite.128.webp"
+    }
+  ]
 }

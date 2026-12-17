@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./iceland.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/iceland/9ee6259434c7/iceland.sprite.png",
   "previewUrl": "./iceland.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/iceland/abdc1cb98ac9/iceland.sprite.128.webp"
+    }
+  ]
 }

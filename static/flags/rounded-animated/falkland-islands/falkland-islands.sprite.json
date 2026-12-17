@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./falkland-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/falkland-islands/feb7228b4c26/falkland-islands.sprite.png",
   "previewUrl": "./falkland-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/falkland-islands/776afd8f8f06/falkland-islands.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sint-eustatius.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/sint-eustatius/54547b647ff0/sint-eustatius.sprite.png",
   "previewUrl": "./sint-eustatius.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/sint-eustatius/4d90eb96b628/sint-eustatius.sprite.128.webp"
+    }
+  ]
 }

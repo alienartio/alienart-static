@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./mauritius.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/mauritius/210ad3a8a596/mauritius.sprite.png",
   "previewUrl": "./mauritius.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/mauritius/19d27b0e4001/mauritius.sprite.128.webp"
+    }
+  ]
 }

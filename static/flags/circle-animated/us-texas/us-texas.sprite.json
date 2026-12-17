@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-texas.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/us-texas/a3662412a122/us-texas.sprite.png",
   "previewUrl": "./us-texas.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/us-texas/c2fc04a5a5d0/us-texas.sprite.128.webp"
+    }
+  ]
 }

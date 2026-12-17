@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./reunion.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/reunion/e23fc327d62b/reunion.sprite.png",
   "previewUrl": "./reunion.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/reunion/a6f1748f9c73/reunion.sprite.128.webp"
+    }
+  ]
 }

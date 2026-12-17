@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./easter-island.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/easter-island/6c0206546e28/easter-island.sprite.png",
   "previewUrl": "./easter-island.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/easter-island/c998edec1dd0/easter-island.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./cambodia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/cambodia/29148a06077c/cambodia.sprite.png",
   "previewUrl": "./cambodia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/cambodia/eadd310ea1e5/cambodia.sprite.128.webp"
+    }
+  ]
 }

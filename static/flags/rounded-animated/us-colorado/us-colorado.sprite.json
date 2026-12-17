@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-colorado.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-colorado/b21b319b124b/us-colorado.sprite.png",
   "previewUrl": "./us-colorado.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-colorado/d867a0a270a3/us-colorado.sprite.128.webp"
+    }
+  ]
 }

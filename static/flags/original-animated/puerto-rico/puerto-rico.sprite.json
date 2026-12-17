@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./puerto-rico.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/puerto-rico/b5966e75d9ce/puerto-rico.sprite.png",
   "previewUrl": "./puerto-rico.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/puerto-rico/2d4b43cafd15/puerto-rico.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./cyprus.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/cyprus/906040bf7947/cyprus.sprite.png",
   "previewUrl": "./cyprus.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/cyprus/7b0404090d59/cyprus.sprite.128.webp"
+    }
+  ]
 }

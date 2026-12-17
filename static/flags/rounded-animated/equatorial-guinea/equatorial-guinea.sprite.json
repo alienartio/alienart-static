@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./equatorial-guinea.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/equatorial-guinea/c921a6cd3c38/equatorial-guinea.sprite.png",
   "previewUrl": "./equatorial-guinea.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/equatorial-guinea/da5f5cb78c3c/equatorial-guinea.sprite.128.webp"
+    }
+  ]
 }

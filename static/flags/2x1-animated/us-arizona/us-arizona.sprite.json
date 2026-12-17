@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-arizona.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/us-arizona/a1fd5e935501/us-arizona.sprite.png",
   "previewUrl": "./us-arizona.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/us-arizona/4267c828cfa4/us-arizona.sprite.128.webp"
+    }
+  ]
 }

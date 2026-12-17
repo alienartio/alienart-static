@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./grenada.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/grenada/a8420acaf080/grenada.sprite.png",
   "previewUrl": "./grenada.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/grenada/29598f3713f9/grenada.sprite.128.webp"
+    }
+  ]
 }

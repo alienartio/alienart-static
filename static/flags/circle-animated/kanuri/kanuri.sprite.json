@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./kanuri.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/kanuri/2428ac676b3e/kanuri.sprite.png",
   "previewUrl": "./kanuri.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/kanuri/bbaf98a9c351/kanuri.sprite.128.webp"
+    }
+  ]
 }

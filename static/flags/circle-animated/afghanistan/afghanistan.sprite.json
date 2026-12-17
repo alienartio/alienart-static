@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./afghanistan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/afghanistan/5ba1fdbb041a/afghanistan.sprite.png",
   "previewUrl": "./afghanistan.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/afghanistan/3e284a99e41c/afghanistan.sprite.128.webp"
+    }
+  ]
 }

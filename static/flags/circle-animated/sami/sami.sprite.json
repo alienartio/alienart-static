@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sami.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/sami/b6806467543f/sami.sprite.png",
   "previewUrl": "./sami.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/sami/169f47703a3a/sami.sprite.128.webp"
+    }
+  ]
 }

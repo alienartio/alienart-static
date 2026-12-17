@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./ottoman-empire.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/ottoman-empire/dba4942be625/ottoman-empire.sprite.png",
   "previewUrl": "./ottoman-empire.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/ottoman-empire/9fd28a317585/ottoman-empire.sprite.128.webp"
+    }
+  ]
 }

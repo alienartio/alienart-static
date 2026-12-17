@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./papua-new-guinea.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/papua-new-guinea/91387d90fc77/papua-new-guinea.sprite.png",
   "previewUrl": "./papua-new-guinea.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/papua-new-guinea/68f50207af62/papua-new-guinea.sprite.128.webp"
+    }
+  ]
 }

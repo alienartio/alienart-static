@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./mauritania.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/mauritania/186bc9705c59/mauritania.sprite.png",
   "previewUrl": "./mauritania.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/mauritania/2d8548e32697/mauritania.sprite.128.webp"
+    }
+  ]
 }

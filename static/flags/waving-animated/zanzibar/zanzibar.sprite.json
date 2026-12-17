@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./zanzibar.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/zanzibar/1c5182ea5ab4/zanzibar.sprite.png",
   "previewUrl": "./zanzibar.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/zanzibar/1692798d0d79/zanzibar.sprite.128.webp"
+    }
+  ]
 }

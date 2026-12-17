@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./pitcairn-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/pitcairn-islands/2a19dd75cc8a/pitcairn-islands.sprite.png",
   "previewUrl": "./pitcairn-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/pitcairn-islands/6f7f727e37d1/pitcairn-islands.sprite.128.webp"
+    }
+  ]
 }

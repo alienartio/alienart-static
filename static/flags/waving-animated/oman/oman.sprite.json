@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./oman.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/oman/e8e55e59ef95/oman.sprite.png",
   "previewUrl": "./oman.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/oman/970f343dd0db/oman.sprite.128.webp"
+    }
+  ]
 }

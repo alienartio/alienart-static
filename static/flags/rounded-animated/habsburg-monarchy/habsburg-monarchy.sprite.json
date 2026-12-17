@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./habsburg-monarchy.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/habsburg-monarchy/56ab2975f6e7/habsburg-monarchy.sprite.png",
   "previewUrl": "./habsburg-monarchy.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/habsburg-monarchy/7471245c6653/habsburg-monarchy.sprite.128.webp"
+    }
+  ]
 }

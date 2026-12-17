@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-oregon.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-oregon/bb97a66991e6/us-oregon.sprite.png",
   "previewUrl": "./us-oregon.webp",
   "width": 768,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 192,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/us-oregon/46dca83f7233/us-oregon.sprite.128.webp"
+    }
+  ]
 }

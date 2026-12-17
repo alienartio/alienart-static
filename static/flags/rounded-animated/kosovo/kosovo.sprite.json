@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./kosovo.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/kosovo/0bcc4a525075/kosovo.sprite.png",
   "previewUrl": "./kosovo.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/kosovo/aef6ab8ad281/kosovo.sprite.128.webp"
+    }
+  ]
 }

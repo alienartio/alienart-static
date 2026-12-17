@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sri-lanka.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/sri-lanka/b6ffa508c5f5/sri-lanka.sprite.png",
   "previewUrl": "./sri-lanka.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/sri-lanka/54458f31606d/sri-lanka.sprite.128.webp"
+    }
+  ]
 }

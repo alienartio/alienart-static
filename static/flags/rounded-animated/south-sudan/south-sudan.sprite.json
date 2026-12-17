@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./south-sudan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/south-sudan/c3a672ecc05c/south-sudan.sprite.png",
   "previewUrl": "./south-sudan.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/south-sudan/8132f92bb9ae/south-sudan.sprite.128.webp"
+    }
+  ]
 }

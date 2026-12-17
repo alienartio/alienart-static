@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-wyoming.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-wyoming/d62e0cfd3ca7/us-wyoming.sprite.png",
   "previewUrl": "./us-wyoming.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-wyoming/1df41e73f44b/us-wyoming.sprite.128.webp"
+    }
+  ]
 }

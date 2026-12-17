@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./cabo-verde.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/cabo-verde/bb2c90dc7437/cabo-verde.sprite.png",
   "previewUrl": "./cabo-verde.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/cabo-verde/c5bcb1153b8a/cabo-verde.sprite.128.webp"
+    }
+  ]
 }

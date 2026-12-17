@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./guarani.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/guarani/2d9a458c267e/guarani.sprite.png",
   "previewUrl": "./guarani.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/guarani/eb54d709a0b4/guarani.sprite.128.webp"
+    }
+  ]
 }

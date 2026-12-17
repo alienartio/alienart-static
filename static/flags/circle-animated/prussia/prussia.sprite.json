@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./prussia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/prussia/fe1bac422622/prussia.sprite.png",
   "previewUrl": "./prussia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/prussia/329509933b64/prussia.sprite.128.webp"
+    }
+  ]
 }

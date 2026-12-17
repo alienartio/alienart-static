@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./switzerland-gr.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/switzerland-gr/326a8680b227/switzerland-gr.sprite.png",
   "previewUrl": "./switzerland-gr.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/switzerland-gr/62748c36372a/switzerland-gr.sprite.128.webp"
+    }
+  ]
 }

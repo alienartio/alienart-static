@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./turkmenistan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/turkmenistan/6b5fe4c1eeae/turkmenistan.sprite.png",
   "previewUrl": "./turkmenistan.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/turkmenistan/a83153fb3d8d/turkmenistan.sprite.128.webp"
+    }
+  ]
 }

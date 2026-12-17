@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./mongolia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/mongolia/59157d98ea88/mongolia.sprite.png",
   "previewUrl": "./mongolia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/mongolia/6752e5c33ec1/mongolia.sprite.128.webp"
+    }
+  ]
 }

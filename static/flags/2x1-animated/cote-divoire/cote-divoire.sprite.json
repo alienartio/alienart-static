@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./cote-divoire.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/cote-divoire/c9a2b79ff89d/cote-divoire.sprite.png",
   "previewUrl": "./cote-divoire.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/cote-divoire/f0cbaa666900/cote-divoire.sprite.128.webp"
+    }
+  ]
 }

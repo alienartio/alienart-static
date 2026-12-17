@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./pakistan-sd.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/pakistan-sd/2f69ece74d36/pakistan-sd.sprite.png",
   "previewUrl": "./pakistan-sd.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/pakistan-sd/f092405b5a7a/pakistan-sd.sprite.128.webp"
+    }
+  ]
 }

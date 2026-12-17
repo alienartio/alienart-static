@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-south-dakota.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-south-dakota/1efd99498952/us-south-dakota.sprite.png",
   "previewUrl": "./us-south-dakota.webp",
   "width": 819,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 205,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-south-dakota/54c14bd7084e/us-south-dakota.sprite.128.webp"
+    }
+  ]
 }

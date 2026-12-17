@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-mississippi.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-mississippi/8f4803a261f2/us-mississippi.sprite.png",
   "previewUrl": "./us-mississippi.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-mississippi/fc73f8df9469/us-mississippi.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-louisiana.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-louisiana/286fbc8dd804/us-louisiana.sprite.png",
   "previewUrl": "./us-louisiana.webp",
   "width": 510,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-louisiana/428820a31242/us-louisiana.sprite.128.webp"
+    }
+  ]
 }

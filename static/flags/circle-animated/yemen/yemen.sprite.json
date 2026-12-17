@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./yemen.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/yemen/1310b077d5a6/yemen.sprite.png",
   "previewUrl": "./yemen.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/yemen/752717df6898/yemen.sprite.128.webp"
+    }
+  ]
 }

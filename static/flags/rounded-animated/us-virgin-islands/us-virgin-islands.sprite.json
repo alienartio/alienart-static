@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-virgin-islands.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-virgin-islands/f836c21d0ee1/us-virgin-islands.sprite.png",
   "previewUrl": "./us-virgin-islands.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/us-virgin-islands/e6ba039c827d/us-virgin-islands.sprite.128.webp"
+    }
+  ]
 }

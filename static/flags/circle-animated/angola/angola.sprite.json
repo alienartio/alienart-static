@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./angola.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/angola/41314e0a25cd/angola.sprite.png",
   "previewUrl": "./angola.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/angola/10c94bc30bb6/angola.sprite.128.webp"
+    }
+  ]
 }

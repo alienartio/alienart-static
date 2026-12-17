@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/us/76318808d643/us.sprite.png",
   "previewUrl": "./us.webp",
   "width": 1024,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 256,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/2x1-animated/us/962cc21444b4/us.sprite.128.webp"
+    }
+  ]
 }

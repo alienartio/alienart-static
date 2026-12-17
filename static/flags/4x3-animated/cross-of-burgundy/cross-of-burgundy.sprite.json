@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./cross-of-burgundy.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/cross-of-burgundy/9b2e2415e7c0/cross-of-burgundy.sprite.png",
   "previewUrl": "./cross-of-burgundy.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/cross-of-burgundy/41f9882539e1/cross-of-burgundy.sprite.128.webp"
+    }
+  ]
 }

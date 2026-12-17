@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./andorra.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/andorra/e76b42381d5e/andorra.sprite.png",
   "previewUrl": "./andorra.webp",
   "width": 683,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 171,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/4x3-animated/andorra/100fa0816ffc/andorra.sprite.128.webp"
+    }
+  ]
 }

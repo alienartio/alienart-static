@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-kentucky.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/us-kentucky/670e255935c4/us-kentucky.sprite.png",
   "previewUrl": "./us-kentucky.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/us-kentucky/f59b9cccb648/us-kentucky.sprite.128.webp"
+    }
+  ]
 }

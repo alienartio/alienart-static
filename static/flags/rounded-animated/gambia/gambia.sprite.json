@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./gambia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/gambia/954fb789e4bd/gambia.sprite.png",
   "previewUrl": "./gambia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/gambia/7b5b51676d2e/gambia.sprite.128.webp"
+    }
+  ]
 }

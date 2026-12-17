@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./japan.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/japan/d8ede82f4886/japan.sprite.png",
   "previewUrl": "./japan.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/japan/7a94a7e81ec2/japan.sprite.128.webp"
+    }
+  ]
 }

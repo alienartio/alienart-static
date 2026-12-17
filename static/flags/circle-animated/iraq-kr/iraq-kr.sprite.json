@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./iraq-kr.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/iraq-kr/917003ac0199/iraq-kr.sprite.png",
   "previewUrl": "./iraq-kr.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/iraq-kr/177e65a1611f/iraq-kr.sprite.128.webp"
+    }
+  ]
 }

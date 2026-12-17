@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-north-dakota.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-north-dakota/41ffa3dd412e/us-north-dakota.sprite.png",
   "previewUrl": "./us-north-dakota.webp",
   "width": 649,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 162,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/original-animated/us-north-dakota/4ee986e5713f/us-north-dakota.sprite.128.webp"
+    }
+  ]
 }

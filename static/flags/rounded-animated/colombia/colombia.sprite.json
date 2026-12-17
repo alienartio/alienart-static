@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./colombia.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/colombia/071f1551d759/colombia.sprite.png",
   "previewUrl": "./colombia.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/colombia/9922f462c95f/colombia.sprite.128.webp"
+    }
+  ]
 }

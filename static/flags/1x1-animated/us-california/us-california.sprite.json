@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./us-california.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-california/f7f15610fae8/us-california.sprite.png",
   "previewUrl": "./us-california.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/1x1-animated/us-california/d4106974b93d/us-california.sprite.128.webp"
+    }
+  ]
 }

@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./germany-1935.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/germany-1935/d2868b576e5c/germany-1935.sprite.png",
   "previewUrl": "./germany-1935.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/germany-1935/a9c59c9943c0/germany-1935.sprite.128.webp"
+    }
+  ]
 }

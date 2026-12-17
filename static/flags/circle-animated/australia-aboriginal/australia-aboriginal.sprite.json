@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./australia-aboriginal.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/australia-aboriginal/28393825ef95/australia-aboriginal.sprite.png",
   "previewUrl": "./australia-aboriginal.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/australia-aboriginal/f5279478a4ed/australia-aboriginal.sprite.128.webp"
+    }
+  ]
 }

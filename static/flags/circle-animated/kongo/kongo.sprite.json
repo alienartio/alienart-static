@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./kongo.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/kongo/72aa0ef5b5c4/kongo.sprite.png",
   "previewUrl": "./kongo.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/circle-animated/kongo/24b1d80921d9/kongo.sprite.128.webp"
+    }
+  ]
 }

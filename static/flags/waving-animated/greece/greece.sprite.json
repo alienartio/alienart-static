@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./greece.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/greece/cdfdf53278fb/greece.sprite.png",
   "previewUrl": "./greece.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/waving-animated/greece/f6fd20d99180/greece.sprite.128.webp"
+    }
+  ]
 }

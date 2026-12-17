@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./sark.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/sark/4a83e0083025/sark.sprite.png",
   "previewUrl": "./sark.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/sark/17ce40130395/sark.sprite.128.webp"
+    }
+  ]
 }

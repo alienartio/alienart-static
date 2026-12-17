@@ -1,9 +1,16 @@
 {
-  "imageUrl": "./trinidad-and-tobago.sprite.png",
+  "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/trinidad-and-tobago/bac28e7bdbeb/trinidad-and-tobago.sprite.png",
   "previewUrl": "./trinidad-and-tobago.webp",
   "width": 512,
   "height": 512,
   "frameRate": 30,
   "frames": 30,
-  "variants": 1
+  "variants": 1,
+  "sizes": [
+    {
+      "width": 128,
+      "height": 128,
+      "imageUrl": "https://alienart-space.nyc3.cdn.digitaloceanspaces.com/flags/rounded-animated/trinidad-and-tobago/5f9802c0c497/trinidad-and-tobago.sprite.128.webp"
+    }
+  ]
 }
