@@ -1,0 +1,11 @@
+{
+  "imageUrl": "./embers-fire.sprite.png",
+  "previewUrl": "./embers-fire.webp",
+  "width": 384,
+  "height": 384,
+  "frameRate": 24,
+  "frames": 36,
+  "variants": 1,
+  "layout": "grid",
+  "columns": 6
+}
