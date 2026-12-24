@@ -1,0 +1,11 @@
+{
+  "imageUrl": "./bell.sprite.png",
+  "previewUrl": "./bell.webp",
+  "width": 320,
+  "height": 320,
+  "frameRate": 24,
+  "frames": 72,
+  "variants": 1,
+  "layout": "grid",
+  "columns": 6
+}

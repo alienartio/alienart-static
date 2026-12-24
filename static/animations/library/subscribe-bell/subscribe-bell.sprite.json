@@ -1,0 +1,11 @@
+{
+  "imageUrl": "./subscribe-bell.sprite.png",
+  "previewUrl": "./subscribe-bell.webp",
+  "width": 720,
+  "height": 200,
+  "frameRate": 24,
+  "frames": 72,
+  "variants": 1,
+  "layout": "grid",
+  "columns": 6
+}

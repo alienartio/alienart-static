@@ -1,0 +1,11 @@
+{
+  "imageUrl": "./subscribe-button.sprite.png",
+  "previewUrl": "./subscribe-button.webp",
+  "width": 560,
+  "height": 200,
+  "frameRate": 24,
+  "frames": 72,
+  "variants": 1,
+  "layout": "grid",
+  "columns": 6
+}
