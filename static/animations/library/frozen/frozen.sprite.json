@@ -7,5 +7,11 @@
   "frames": 54,
   "variants": 1,
   "layout": "grid",
-  "columns": 6
+  "columns": 6,
+  "tile": {
+    "color": "#0a3350",
+    "x": 0.06,
+    "y": 0.08,
+    "size": 0.88
+  }
 }

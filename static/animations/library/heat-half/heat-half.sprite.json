@@ -1,11 +1,17 @@
 {
-  "imageUrl": "./heat-half.sprite.png",
-  "previewUrl": "./heat-half.webp",
+  "imageUrl": "../embers/embers.sprite.png",
+  "previewUrl": "../embers/embers.webp",
   "width": 384,
   "height": 384,
   "frameRate": 24,
   "frames": 36,
   "variants": 1,
   "layout": "grid",
-  "columns": 6
+  "columns": 6,
+  "tile": {
+    "color": "#2b0f08",
+    "x": 0.23,
+    "y": 0.38,
+    "size": 0.54
+  }
 }
